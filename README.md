@@ -8,3 +8,6 @@
 4. Instalar dependencias: `pip install -r requirements.txt`
 5. Crear archivo `.env` con la variable `DATABASE_URL`
 6. Ejecutar: `uvicorn main:app --reload`
+
+ http://localhost:8000/docs#/Pr%C3%A9stamos
+ http://localhost:8000/
